@@ -1,0 +1,21 @@
+path: ../Core
+train: # train images (relative to 'path')  16551 images
+  - train/images
+  - train/labels
+  #- images/val2012
+  #- images/val2007
+val: # val images (relative to 'path')  4952 images
+  - valid/images
+  - valid/labels
+test: # test images (optional)
+  - test/images
+  - test/labels
+nc: 6
+names:
+  0: brown_spot
+  1: corn_rust
+  2: corn_smut
+  3: downy_mildew
+  4: grey_leaf_spot
+  5: leaf_blight
+# ['brown_spot', 'corn_rust', 'corn_smut', 'downy_mildew', 'grey_leaf_spot', 'leaf_blight']

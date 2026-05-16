@@ -1,0 +1,20 @@
+path: ../Jluat-MHJ
+train: # train images (relative to 'path')  16551 images
+  - train/images
+  - train/labels
+  #- images/val2012
+  #- images/val2007
+val: # val images (relative to 'path')  4952 images
+  - val/images
+  - val/labels
+test: # test images (optional)
+  - test/images
+  - test/labels
+nc: 6
+names:
+  0: rolled-in scale
+  1: patches
+  2: crazing
+  3: pitted surface
+  4: inclusion
+  5: scratches

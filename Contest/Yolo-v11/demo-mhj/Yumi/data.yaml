@@ -1,0 +1,15 @@
+#train: ./Yumi/train/images
+#val: ./Yumi/val/images
+#test: ./Yumi/test/images
+
+train: C:/Users/22279/Desktop/大三/Contest/Yolo-v11/demo-mhj/Yumi/train/images
+val: C:/Users/22279/Desktop/大三/Contest/Yolo-v11/demo-mhj/Yumi/val/images
+test: C:/Users/22279/Desktop/大三/Contest/Yolo-v11/demo-mhj/Yumi/test/images
+nc: 6
+names: ['brown_spot', 'corn_rust', 'corn_smut', 'downy_mildew', 'grey_leaf_spot', 'leaf_blight']
+#roboflow:
+# workspace: corn-leaf-disease
+#project: corn_disease-6byyz
+#version: 1
+#license: CC BY 4.0
+#url: https://universe.roboflow.com/corn-leaf-disease/corn_disease-6byyz/dataset/1

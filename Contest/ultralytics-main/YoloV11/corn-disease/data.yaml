@@ -1,0 +1,14 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['brown_spot', 'corn_rust', 'corn_smut', 'downy_mildew', 'grey_leaf_spot', 'leaf_blight']
+"""
+roboflow:
+  workspace: corn-leaf-disease
+  project: corn_disease-6byyz
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/corn-leaf-disease/corn_disease-6byyz/dataset/1
+"""
